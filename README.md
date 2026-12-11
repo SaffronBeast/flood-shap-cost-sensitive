@@ -76,17 +76,6 @@ Expected output:
 
 Pinned dependencies in `requirements.txt`: `python==3.11`, `numpy==1.26.4`, `pandas==2.2.2`, `scikit-learn==1.5.1`, `xgboost==2.1.1`, `lightgbm==4.5.0`, `shap==0.46.0`, `matplotlib==3.9.2`, `pyyaml==6.0.2`.
 
-## Citation
-
-```bibtex
-@inproceedings{saudarshan2026flood,
-  title={Explainable and Cost-Sensitive Flood Probability Prediction: A Comparative Study of Linear and Tree-Based Models},
-  author={Saudarshan, Harsh and Bharti, Jasna},
-  year={2026},
-  doi={10.5281/zenodo.<ZENODO_DOI>}
-}
-```
-
 ## License
 
 - **Code:** [MIT License](./LICENSE)
