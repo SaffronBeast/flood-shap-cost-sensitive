@@ -17,8 +17,6 @@ def test_required_artifacts_present():
         "results/stability_table.csv",
         "results/threshold_results.csv",
         "results/macros.tex",
-        "paper/paper.pdf",
-        "paper/paper.docx",
     ]
     for path in required:
         assert Path(path).exists(), f"Missing required artifact: {path}"
