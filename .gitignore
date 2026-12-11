@@ -1,0 +1,16 @@
+data/raw/
+data/*.csv
+!data/README.md
+models/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+kaggle.json
+logs/*.log
+.ipynb_checkpoints/
+*.joblib
+*.pkl
+.DS_Store
+.vscode/
+.idea/

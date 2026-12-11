@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Explainable and Cost-Sensitive Flood Probability Prediction: A Comparative Study of Linear and Tree-Based Models"
+authors:
+  - family-names: Saudarshan
+    given-names: Harsh
+    affiliation: "Indian Institute of Technology Patna"
+    email: h.saudarshan@gmail.com
+  - family-names: Bharti
+    given-names: Jasna
+    affiliation: "Guru Ghasidas Vishwavidyalaya"
+    email: bharti.jasna07@gmail.com
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/saffronbeast/flood-shap-cost-sensitive"
+keywords:
+  - flood prediction
+  - explainable AI
+  - SHAP
+  - cost-sensitive learning
+  - calibration
+  - disaster risk reduction

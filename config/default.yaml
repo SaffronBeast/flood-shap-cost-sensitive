@@ -1,0 +1,11 @@
+seed: 42
+data:
+  subsample_size: 50000
+  split_ratio: [0.8, 0.2]
+  target_column: FloodProbability
+  drop_columns: [id]
+paths:
+  data_dir: data/raw
+  results_dir: results
+  figures_dir: figures
+  models_dir: models

@@ -1,0 +1,10 @@
+primary_k: 5
+cost_ratios: [1, 2, 5, 10, 20]
+primary_percentile: 80
+sensitivity_percentile: 90
+threshold_grid_min: 0.05
+threshold_grid_max: 0.95
+outer_cv_folds: 5
+inner_cv_folds: 3
+calibration_method: isotonic
+calibration_cv: 5
