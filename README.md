@@ -2,8 +2,6 @@
 
 Harsh Saudarshan (IIT Patna) · Jasna Bharti (Guru Ghasidas Vishwavidyalaya)
 
-📄 Paper: [PDF](./paper/paper.pdf) · 📦 DOI: `10.5281/zenodo.<ZENODO_DOI>` · 📊 Dataset: [Kaggle S4E5](https://www.kaggle.com/competitions/playground-series-s4e5)
-
 ![Python](https://img.shields.io/badge/python-3.11-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![License: CC BY 4.0](https://img.shields.io/badge/Text%20%26%20Figures-CC--BY--4.0-lightgrey.svg)
